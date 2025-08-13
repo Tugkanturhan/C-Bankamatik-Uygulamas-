@@ -1,0 +1,10 @@
+tugkan    1 100 100 01
+ahmed     2 100 100 02
+emre      3 100 100 03
+anil      4 100 100 04
+polat     5 100 100 05
+mehmed    6 100 100 06
+mustafa   7 100 100 07
+berktug   8 100 100 08
+sura      9 100 100 09
+goktug    10 600 0 10
